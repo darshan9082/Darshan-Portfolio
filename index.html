@@ -1,294 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Darshan Mishra | SOC Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Darshan Mishra — Aspiring SOC Analyst and Cybersecurity learner.">
+  <title>Darshan Mishra — Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Background Effects -->
-    <div class="grid-background"></div>
-    <div class="cursor-glow"></div>
-    <div class="background-glow"></div>
-
-    <!-- Boot Screen -->
-    <div class="boot-screen" id="boot-screen">
-        <div class="terminal-text">
-            Initializing Security Console...
-        </div>
-    </div>
-
-    <!-- Navbar -->
-    <nav class="navbar">
-
-        <div class="logo">
-            DARSHAN
-        </div>
-
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="hero">
-
-        <div class="hero-content">
-
-            <p class="small-text">
-                SOC Analyst • Cybersecurity • Blue Team
-            </p>
-
-            <h1>
-                Darshan <span>Mishra</span>
-            </h1>
-
-            <h2>
-                Cybersecurity Enthusiast | SOC Aspirant
-            </h2>
-
-            <h3 id="typing-text"></h3>
-
-            <p class="hero-description">
-                First-year AI&DS student passionate about cybersecurity,
-                SOC operations, Linux, log analysis,
-                networking, and practical security projects.
-            </p>
-
-            <div class="buttons">
-
-                <a href="https://github.com/darshan9082"
-                class="btn"
-                target="_blank">
-
-                GitHub
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/darshan-mishra-41b8a236b"
-                class="btn-outline"
-                target="_blank">
-
-                LinkedIn
-
-                </a>
-
-            </div>
-
-            <!-- Stats -->
-            <div class="stats">
-
-                <div class="stat-box">
-                    <h2 class="counter"
-                    data-target="3">
-                    0
-                    </h2>
-
-                    <p>Certificates</p>
-                </div>
-
-                <div class="stat-box">
-                    <h2 class="counter"
-                    data-target="1">
-                    0
-                    </h2>
-
-                    <p>Projects</p>
-                </div>
-
-            </div>
-
-        </div>
-
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <section class="profile-card tilt-card" aria-labelledby="name">
+      <div class="profile-top"><div class="avatar" aria-hidden="true">DM</div><div><p class="eyebrow">Cybersecurity Portfolio</p><h1 id="name">Darshan Mishra</h1><p class="role">Cybersecurity Intern at UptoSkills · Aspiring SOC Analyst</p></div></div>
+      <p class="intro">I’m building hands-on skills in blue-team security, log analysis, networking and practical threat detection.</p>
+      <div class="quick-links" aria-label="Social links"><a href="https://github.com/darshan9082" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/darshan-mishra-41b8a236b" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://tryhackme.com/p/darshan177208" target="_blank" rel="noreferrer">TryHackMe <span>↗</span></a><a href="mailto:darshan177208@gmail.com">Email <span>↗</span></a></div>
+      <div class="profile-meta"><span>Blue Team</span><span>Threat Detection</span><span>Linux</span><span>Web Security</span></div>
     </section>
-
-    <!-- About -->
-    <section id="about"
-    class="section hidden">
-
-        <h2 class="section-title">
-            Who Am I?
-        </h2>
-
-        <div class="card">
-
-            <p>> whoami</p>
-
-            <br>
-
-            <p>
-                A cybersecurity enthusiast currently exploring
-                SOC operations, Linux systems, networking,
-                web security, and log analysis through
-                practical projects and hands-on learning.
-            </p>
-
-        </div>
-
-    </section>
-
-    <!-- Skills -->
-    <section id="skills"
-    class="section hidden">
-
-        <h2 class="section-title">
-            Skills
-        </h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">Python</div>
-            <div class="skill-card">Kali Linux</div>
-            <div class="skill-card">Networking</div>
-            <div class="skill-card">SOC Concepts</div>
-            <div class="skill-card">Log Analysis</div>
-            <div class="skill-card">Linux</div>
-            <div class="skill-card">GitHub</div>
-
-        </div>
-
-    </section>
-
-    <!-- Projects -->
-    <section id="projects"
-    class="section hidden">
-
-        <h2 class="section-title">
-            Projects
-        </h2>
-
-        <div class="project-card">
-
-            <h3>
-                🛡 SOC Web Log Analyzer
-            </h3>
-
-            <p>
-                A Python-based SOC-style web log analyzer
-                built using Kali Linux to analyze Apache
-                server logs, monitor IP activity,
-                HTTP status codes, request methods,
-                and generate security reports.
-            </p>
-
-            <br>
-
-            <a href="https://github.com/darshan9082/SOC-Log-Analyzer"
-            class="btn"
-            target="_blank">
-
-            View GitHub
-
-            </a>
-
-        </div>
-
-    </section>
-
-    <!-- Certificates -->
-    <section id="certificates"
-    class="section hidden">
-
-        <h2 class="section-title">
-            Certificates
-        </h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                🏅 Cisco Networking
-            </div>
-
-            <div class="skill-card">
-                🏅 Security Blue Team
-                <br>
-                Network Analysis
-            </div>
-
-            <div class="skill-card">
-                🏅 Tutedude Cybersecurity
-                <br>
-                (In Progress)
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Contact -->
-    <section id="contact"
-    class="section hidden">
-
-        <h2 class="section-title">
-            Contact
-        </h2>
-
-        <div class="card">
-
-            <p>
-                root@darshan:~$ whoami
-            </p>
-
-            <br>
-
-            <p>
-                📧 Email:
-                <a href="mailto:darshan177208@gmail.com">
-                    darshan177208@gmail.com
-                </a>
-            </p>
-
-            <br>
-
-            <p>
-                💻 GitHub:
-                <a href="https://github.com/darshan9082"
-                target="_blank">
-
-                github.com/darshan9082
-
-                </a>
-            </p>
-
-            <br>
-
-            <p>
-                🔗 LinkedIn:
-                <a href="https://www.linkedin.com/in/darshan-mishra-41b8a236b"
-                target="_blank">
-
-                Connect With Me
-
-                </a>
-            </p>
-
-        </div>
-
-    </section>
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © 2026 Darshan Mishra |
-            Built with HTML, CSS & JavaScript
-        </p>
-
-    </footer>
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+    <nav class="section-nav" aria-label="Page sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Project</a><a href="#certificates">Certificates</a></nav>
+    <section id="about" class="content-card reveal"><p class="section-label">01 / About</p><h2>Learning security by doing.</h2><p>I’m pursuing a B.Tech in Artificial Intelligence &amp; Data Science, graduating in 2029. Alongside my studies, I’m completing a three-month Cybersecurity Internship at UptoSkills. I’m building hands-on knowledge in blue-team security, networking, log analysis and threat detection, while actively exploring web security and penetration testing.</p></section>
+    <section id="skills" class="content-card reveal"><p class="section-label">02 / Skills</p><div class="skills-grid"><span>Python</span><span>Kali Linux</span><span>Networking</span><span>SOC Concepts</span><span>Log Analysis</span><span>Linux</span><span>Git &amp; GitHub</span><span>SQL Injection</span></div></section>
+    <section id="projects" class="content-card project-card reveal"><p class="section-label">03 / Featured project</p><div class="project-heading"><div><h2>SOC Web Log Analyzer</h2><p class="muted">Python · Apache Logs · Kali Linux</p></div><span class="project-mark">01</span></div><p>A Python-based SOC-style web log analyzer that reviews Apache server logs, identifies IP activity, HTTP status codes and request methods, then generates a concise security report.</p><a class="project-link" href="https://github.com/darshan9082/SOC-Log-Analyzer" target="_blank" rel="noreferrer">View project on GitHub <span>↗</span></a></section>
+    <section id="certificates" class="content-card reveal"><p class="section-label">04 / Certificates</p><h2>Courses &amp; learning milestones</h2><div class="certificate-list">
+      <article><div><h3>Infrastructure Protection</h3><p>OPSWAT</p></div><time datetime="2026-08">Aug 2026</time></article>
+      <article><div><h3>AI for Cybersecurity</h3><p>LinkedIn</p></div><time datetime="2026-08">Aug 2026</time></article>
+      <article><div><h3>SQL Injection</h3><p>CodeRed</p></div><time datetime="2026-08">Aug 2026</time></article>
+      <article><div><h3>Cyber Security</h3><p>Tutedude</p></div><time datetime="2026-07">Jul 2026</time></article>
+      <article><div><h3>Cybersecurity Analyst Job Simulation</h3><p>Forage</p></div><time datetime="2026-06">Jun 2026</time></article>
+      <article><div><h3>Mastercard Cybersecurity Job Simulation</h3><p>Mastercard</p></div><time datetime="2026-06">Jun 2026</time></article>
+      <article><div><h3>Deloitte Australia Cyber Job Simulation</h3><p>Deloitte</p></div><time datetime="2026-06">Jun 2026</time></article>
+      <article><div><h3>Cyber Security in IoT</h3><p>FutureSkills Prime</p></div><time datetime="2026-04">Apr 2026</time></article>
+      <article><div><h3>Network Analysis</h3><p>Security Blue Team</p></div><time datetime="2026-04">Apr 2026</time></article>
+      <article><div><h3>Firewall 101</h3><p>Infosys Springboard</p></div><time datetime="2026-03">Mar 2026</time></article>
+      <article><div><h3>Networking Basics</h3><p>Cisco</p></div><time datetime="2026-01">Jan 2026</time></article>
+      <article><div><h3>Advent of Cyber 2025</h3><p>TryHackMe</p></div><time datetime="2025-12">Dec 2025</time></article>
+    </div></section>
+    <section class="contact-card reveal"><p>Open to learning, collaborating and building security projects.</p><a href="mailto:darshan177208@gmail.com">Let’s connect <span>↗</span></a></section>
+    <footer>© 2026 Darshan Mishra</footer>
+  </main><script src="script.js"></script>
+</body></html>
