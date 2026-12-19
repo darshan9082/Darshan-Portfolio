@@ -3,41 +3,219 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Darshan Mishra — Aspiring SOC Analyst and Cybersecurity learner.">
-  <title>Darshan Mishra — Cybersecurity Portfolio</title>
+  <meta name="theme-color" content="#061018">
+  <meta name="description" content="Darshan Mishra — AI & Data Science engineering student, cybersecurity enthusiast, and developer.">
+  <title>DARSHAN.exe — Classified Intelligence</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <main class="page-shell">
-    <section class="profile-card tilt-card" aria-labelledby="name">
-      <div class="profile-top"><div class="avatar" aria-hidden="true">DM</div><div><p class="eyebrow">Cybersecurity Portfolio</p><h1 id="name">Darshan Mishra</h1><p class="role">Cybersecurity Intern at UptoSkills · Aspiring SOC Analyst</p></div></div>
-      <p class="intro">I’m building hands-on skills in blue-team security, log analysis, networking and practical threat detection.</p>
-      <div class="quick-links" aria-label="Social links"><a href="https://github.com/darshan9082" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.linkedin.com/in/darshan-mishra-41b8a236b" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://tryhackme.com/p/darshan177208" target="_blank" rel="noreferrer">TryHackMe <span>↗</span></a><a href="mailto:darshan177208@gmail.com">Email <span>↗</span></a></div>
-      <div class="profile-meta"><span>Blue Team</span><span>Threat Detection</span><span>Linux</span><span>Web Security</span></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="DARSHAN.exe home"><span class="brand-mark">D<span>/</span></span><span>DARSHAN<span class="muted">.exe</span></span></a>
+    <div class="top-status"><span class="pulse"></span> SYSTEM ONLINE <span class="status-divider">/</span> <span id="clock">--:--:--</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav id="nav">
+      <a href="#profile">PROFILE</a><a href="#capabilities">CAPABILITIES</a><a href="#projects">PROJECTS</a><a href="#experience">EXPERIENCE</a><a href="#leadership">LEADERSHIP</a><a href="#certifications">CERTIFICATIONS</a><a href="#contact">CONTACT</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="tiny-dot"></span> CLASSIFIED PERSONNEL FILE <span class="eyebrow-line"></span> <span>NO. DM-001</span></div>
+          <p class="overline">CYBERSPACE // PERSONAL PORTFOLIO</p>
+          <h1>Think beyond<br><span class="outline">the system.</span></h1>
+          <p class="hero-desc">I'm <strong>Darshan Mishra</strong> — a cybersecurity enthusiast and developer exploring systems, building tools, and learning how technology works beneath the surface.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore projects <span>↗</span></a>
+            <a class="btn btn-ghost" href="#profile">Access profile <span>↓</span></a>
+          </div>
+          <div class="hero-meta"><span>LOCATION <b>INDIA</b></span><span>FOCUS <b>SECURITY / DEVELOPMENT</b></span><span>HACKATHONS <b>03 NATIONAL-LEVEL</b></span><span>MODE <b class="cyan">BUILDING</b></span></div>
+        </div>
+        <div class="portrait-panel">
+          <div class="panel-top"><span>SUBJECT IDENTIFIED</span><span class="redacted">● VERIFIED</span></div>
+          <div class="portrait-frame">
+            <div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
+            <div class="portrait-hud hud-a">ID: DM-001<br>CLASS: OPERATOR</div>
+            <div class="portrait-hud hud-b">VISUAL<br>RECORD // 01</div>
+            <img src="images/darshanpfp.webp" alt="Darshan's cyber-themed profile picture" class="portrait">
+            <div class="portrait-sweep"></div>
+            <div class="portrait-label"><span>PERSONNEL</span><strong>DARSHAN MISHRA</strong></div>
+          </div>
+          <div class="panel-bottom"><span>BIOMETRIC VISUAL // ENCRYPTED</span><span>◈ 19.0760° N</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DECRYPT</span><div class="scroll-track"><i></i></div><span>01 — 04</span></div>
     </section>
-    <nav class="section-nav" aria-label="Page sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Project</a><a href="#certificates">Certificates</a></nav>
-    <section id="about" class="content-card reveal"><p class="section-label">01 / About</p><h2>Learning security by doing.</h2><p>I’m pursuing a B.Tech in Artificial Intelligence &amp; Data Science, graduating in 2029. Alongside my studies, I’m completing a three-month Cybersecurity Internship at UptoSkills. I’m building hands-on knowledge in blue-team security, networking, log analysis and threat detection, while actively exploring web security and penetration testing.</p></section>
-    <section id="skills" class="content-card reveal"><p class="section-label">02 / Skills</p><div class="skills-grid"><span>Python</span><span>Kali Linux</span><span>Networking</span><span>SOC Concepts</span><span>Log Analysis</span><span>Linux</span><span>Git &amp; GitHub</span><span>SQL Injection</span></div></section>
-    <section id="projects" class="content-card project-card reveal"><p class="section-label">03 / Featured project</p><div class="project-heading"><div><h2>SOC Web Log Analyzer</h2><p class="muted">Python · Apache Logs · Kali Linux</p></div><span class="project-mark">01</span></div><p>A Python-based SOC-style web log analyzer that reviews Apache server logs, identifies IP activity, HTTP status codes and request methods, then generates a concise security report.</p><a class="project-link" href="https://github.com/darshan9082/SOC-Log-Analyzer" target="_blank" rel="noreferrer">View project on GitHub <span>↗</span></a></section>
-    <section id="certificates" class="content-card reveal"><p class="section-label">04 / Certificates</p><h2>Courses &amp; learning milestones</h2><div class="certificate-list">
-      <article><div><h3>Infrastructure Protection</h3><p>OPSWAT</p></div><time datetime="2026-08">Aug 2026</time></article>
-      <article><div><h3>AI for Cybersecurity</h3><p>LinkedIn</p></div><time datetime="2026-08">Aug 2026</time></article>
-      <article><div><h3>SQL Injection</h3><p>CodeRed</p></div><time datetime="2026-08">Aug 2026</time></article>
-      <article><div><h3>Cyber Security</h3><p>Tutedude</p></div><time datetime="2026-07">Jul 2026</time></article>
-      <article><div><h3>Cybersecurity Analyst Job Simulation</h3><p>Forage</p></div><time datetime="2026-06">Jun 2026</time></article>
-      <article><div><h3>Mastercard Cybersecurity Job Simulation</h3><p>Mastercard</p></div><time datetime="2026-06">Jun 2026</time></article>
-      <article><div><h3>Deloitte Australia Cyber Job Simulation</h3><p>Deloitte</p></div><time datetime="2026-06">Jun 2026</time></article>
-      <article><div><h3>Cyber Security in IoT</h3><p>FutureSkills Prime</p></div><time datetime="2026-04">Apr 2026</time></article>
-      <article><div><h3>Network Analysis</h3><p>Security Blue Team</p></div><time datetime="2026-04">Apr 2026</time></article>
-      <article><div><h3>Firewall 101</h3><p>Infosys Springboard</p></div><time datetime="2026-03">Mar 2026</time></article>
-      <article><div><h3>Networking Basics</h3><p>Cisco</p></div><time datetime="2026-01">Jan 2026</time></article>
-      <article><div><h3>Advent of Cyber 2025</h3><p>TryHackMe</p></div><time datetime="2025-12">Dec 2025</time></article>
+
+    <section class="ticker" aria-label="Areas of interest"><div class="ticker-track">
+      <span>LINUX</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>NETWORKING</span><b>✳</b><span>DEVELOPMENT</span><b>✳</b><span>VAPT</span><b>✳</b>
+      <span>LINUX</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>NETWORKING</span><b>✳</b><span>DEVELOPMENT</span><b>✳</b><span>VAPT</span><b>✳</b>
     </div></section>
-    <section class="contact-card reveal"><p>Open to learning, collaborating and building security projects.</p><a href="mailto:darshan177208@gmail.com">Let’s connect <span>↗</span></a></section>
-    <footer>© 2026 Darshan Mishra</footer>
-  </main><script src="script.js"></script>
-</body></html>
+
+    <section class="content-section section-wrap" id="profile">
+      <div class="section-heading"><span class="section-index">01 / IDENTITY</span><h2>Operator <em>profile</em></h2><span class="heading-line"></span></div>
+      <div class="profile-grid">
+        <div class="profile-stamp"><span>DM</span><small>EST. IN CURIOSITY<br>DRIVEN BY QUESTIONS</small></div>
+        <div class="profile-text"><p class="lead">Curiosity is the starting point. Understanding systems is the mission.</p><p>I'm an AI & Data Science engineering student with a strong interest in Linux, networking, and cybersecurity. I enjoy learning by experimenting, building practical projects, and figuring out how things work end to end.</p><p class="small-note">// This file is a snapshot of what I'm exploring and building.</p></div>
+        <div class="profile-facts"><div><small>DISCIPLINE</small><strong>AI & DATA SCIENCE</strong></div><div><small>INTERESTS</small><strong>LINUX · SECURITY · WEB</strong></div><div><small>CURRENT STATUS</small><strong class="cyan">ALWAYS LEARNING</strong></div></div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="capabilities">
+      <div class="section-heading"><span class="section-index">02 / TOOLKIT</span><h2>Core <em>capabilities</em></h2><span class="heading-line"></span></div>
+      <div class="capability-grid">
+        <article class="cap-card"><div class="card-number">CAP_01</div><div class="cap-icon">⌘</div><h3>Linux & Systems</h3><p>Working with Linux environments, command-line tools, services, and essential system administration tasks.</p><div class="tags"><span>KALI LINUX</span><span>UBUNTU</span><span>CLI</span></div></article>
+        <article class="cap-card"><div class="card-number">CAP_02</div><div class="cap-icon">⌁</div><h3>Cybersecurity</h3><p>Exploring reconnaissance, web application security testing, vulnerability assessment, and security analysis.</p><div class="tags"><span>WEB SECURITY</span><span>VAPT</span><span>RECON</span></div></article>
+        <article class="cap-card"><div class="card-number">CAP_03</div><div class="cap-icon">⌬</div><h3>Development</h3><p>Building practical applications and understanding how frontend interfaces, backend services, and APIs work together.</p><div class="tags"><span>HTML / CSS</span><span>PYTHON</span><span>C / C++</span><span>LINUX</span></div></article>
+        <article class="cap-card"><div class="card-number">CAP_04</div><div class="cap-icon">◈</div><h3>Networking</h3><p>Understanding how devices communicate, how network traffic moves, and how to investigate connectivity issues.</p><div class="tags"><span>NETWORK FUNDAMENTALS</span><span>NETWORK ANALYSIS</span><span>TROUBLESHOOTING</span></div></article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="projects">
+      <div class="section-heading"><span class="section-index">03 / FIELD WORK</span><h2>Selected <em>projects</em></h2><span class="heading-line"></span></div>
+      <div class="project-list project-list-cards">
+        <article class="project-row project-card featured-project">
+          <div class="project-id">PRJ.001 / FEATURED</div>
+          <div class="project-main">
+            <div class="project-kicker">BLUE TEAM / SECURITY OPERATIONS</div>
+            <h3>SOC Log Analyzer</h3>
+            <p>A Python-based security log analysis tool that reviews authentication activity, flags repeated failed logins and suspicious IP behaviour, assigns risk levels, and generates an investigation-focused report.</p>
+            <div class="project-meta"><span>PERSONAL PROJECT</span><span>IN DEVELOPMENT</span><span>ORIGINAL PROJECT</span></div>
+            <div class="tags"><span>PYTHON</span><span>KALI LINUX</span><span>LOG ANALYSIS</span><span>THREAT DETECTION</span></div>
+            <a class="project-repo-link" href="https://github.com/darshan9082/SOC-Log-Analyzer" target="_blank" rel="noopener noreferrer">VIEW SOURCE ON GITHUB <span>↗</span></a>
+          </div>
+          <div class="project-status"><span class="status-ring"></span> FEATURED PROJECT</div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="project-row project-card">
+          <div class="project-id">PRJ.002</div>
+          <div class="project-main">
+            <div class="project-kicker">TRAVEL INTELLIGENCE / AI</div>
+            <h3>VOYAGE</h3>
+            <p>An intelligent travel-resilience platform that helps respond to journey disruptions by finding practical alternative travel plans across transport modes.</p>
+            <div class="project-meta"><span>PILLAI COLLEGE OF ENGINEERING</span><span>24-HOUR NATIONAL HACKATHON</span><span>TEAM SMOKER</span></div>
+            <div class="tags"><span>FASTAPI</span><span>REACT</span><span>OR-TOOLS</span><span>XGBOOST</span></div>
+          </div>
+          <div class="project-status"><span class="status-ring"></span> HACKATHON PROJECT</div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="project-row project-card">
+          <div class="project-id">PRJ.003</div>
+          <div class="project-main">
+            <div class="project-kicker">COMPUTER VISION / SMART MOBILITY</div>
+            <h3>Vision X</h3>
+            <p>An intelligent ANPR and traffic-mobility platform that detects vehicles, reads number plates, and helps track vehicle movement across camera feeds.</p>
+            <div class="project-meta"><span>MINDCRAFT HACKATHON</span><span>D. Y. PATIL COLLEGE, KOLHAPUR</span><span>TEAM SMOKER</span></div>
+            <div class="tags"><span>NEXT.JS</span><span>TYPESCRIPT</span><span>YOLO11</span><span>TrOCR</span></div>
+          </div>
+          <div class="project-status"><span class="status-ring"></span> HACKATHON PROJECT</div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+
+        <article class="project-row project-card">
+          <div class="project-id">PRJ.004</div>
+          <div class="project-main">
+            <div class="project-kicker">ESPORTS ANALYTICS / AI</div>
+            <h3>ScoutForge</h3>
+            <p>An esports scouting platform focused on player evaluation, role insights, player comparison, and data-informed roster decisions for competitive teams.</p>
+            <div class="project-meta"><span>SANJAY GHODAWAT UNIVERSITY</span><span>3RD NATIONAL-LEVEL HACKATHON</span><span>TEAM SMOKER</span></div>
+            <div class="tags"><span>NEXT.JS</span><span>FASTAPI</span><span>PYTHON</span><span>WHISPER</span></div>
+          </div>
+          <div class="project-status"><span class="status-ring"></span> HACKATHON PROJECT</div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+      <p class="disclaimer">// Four selected builds: one ongoing personal security tool and three national-level hackathon projects.</p>
+    </section>
+
+    <section class="content-section section-wrap" id="experience">
+      <div class="section-heading"><span class="section-index">04 / EXPERIENCE</span><h2>Experience & <em>recognition</em></h2><span class="heading-line"></span></div>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <div class="experience-top"><span class="experience-type">INTERNSHIP</span><span class="experience-index">EXP_01</span></div>
+          <h3>Cybersecurity Intern</h3>
+          <p class="experience-org">UPTOSKILLS</p>
+          <p>Worked on manual security testing activities, executed test cases, checked application behaviour, and documented observations during the internship.</p>
+          <div class="tags"><span>MANUAL TESTING</span><span>WEB SECURITY</span><span>TEST CASES</span></div>
+        </article>
+        <article class="experience-card recognition-card">
+          <div class="experience-top"><span class="experience-type">HACKATHON PARTICIPATION</span><span class="experience-index">REC_01</span></div>
+          <div class="recognition-number">03</div>
+          <h3>National-Level Hackathons</h3>
+          <p>Participated in three national-level hackathons as part of Team Smoker, collaborating on projects across travel intelligence, computer vision, and esports analytics.</p>
+          <div class="recognition-venues"><span>PILLAI COLLEGE OF ENGINEERING</span><span>D. Y. PATIL COLLEGE, KOLHAPUR</span><span>SANJAY GHODAWAT UNIVERSITY</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="leadership">
+      <div class="section-heading"><span class="section-index">05 / LEADERSHIP</span><h2>Leadership & <em>responsibility</em></h2><span class="heading-line"></span></div>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <div class="experience-top"><span class="experience-type">STUDENT LEADERSHIP</span><span class="experience-index">ROLE_01</span></div>
+          <h3>Cybersecurity Head</h3>
+          <p class="experience-org">GDG ON CAMPUS · LSPGCOER</p>
+          <p>Cybersecurity domain lead for the 2026–2027 tenure, contributing to the campus developer community through security-focused learning, technical activities, and peer engagement.</p>
+          <div class="tags"><span>COMMUNITY</span><span>CYBERSECURITY</span><span>TECHNICAL LEADERSHIP</span></div>
+        </article>
+        <article class="experience-card">
+          <div class="experience-top"><span class="experience-type">COLLEGE RESPONSIBILITY</span><span class="experience-index">ROLE_02</span></div>
+          <h3>Training & Placement Officer</h3>
+          <p class="experience-org">GOVERNMENT COLLEGE OF ENGINEERING, RATNAGIRI</p>
+          <p>Serving as a student Training and Placement Officer, supporting placement-related coordination and communication between students and the training and placement process.</p>
+          <div class="tags"><span>COORDINATION</span><span>COMMUNICATION</span><span>STUDENT REPRESENTATION</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="certifications">
+      <div class="section-heading"><span class="section-index">06 / CREDENTIALS</span><h2>Certifications & <em>training</em></h2><span class="heading-line"></span></div>
+      <p class="credentials-intro">A record of completed learning paths, practical labs, and professional simulations.</p>
+      <div class="credentials-grid">
+        <article class="credential-card"><span class="credential-no">01</span><div><h3>Cybersecurity Internship</h3><p>UptoSkills · Dec 2026</p></div><span class="credential-kind">INTERNSHIP</span></article>
+        <article class="credential-card"><span class="credential-no">02</span><div><h3>SKYBER CTF — Winner</h3><p>Skyber Technologies · Sep 2026</p></div><span class="credential-kind">CTF</span></article>
+        <article class="credential-card"><span class="credential-no">03</span><div><h3>Infrastructure Protection</h3><p>OPSWAT · Aug 2026</p></div><span class="credential-kind">TRAINING</span></article>
+        <article class="credential-card"><span class="credential-no">04</span><div><h3>AI for Cybersecurity</h3><p>LinkedIn Learning · Aug 2026</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">05</span><div><h3>SQL Injection</h3><p>CodeRed — Continuous Learning Platform · Aug 2026</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">06</span><div><h3>Cyber Security</h3><p>Tutedude · Jul 2026</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">07</span><div><h3>Linux</h3><p>Tutedude · Completion certificate</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">08</span><div><h3>CyberSecurity Analyst</h3><p>Forage · Jun 2026</p></div><span class="credential-kind">JOB SIMULATION</span></article>
+        <article class="credential-card"><span class="credential-no">09</span><div><h3>Mastercard</h3><p>Forage · Jun 2026</p></div><span class="credential-kind">JOB SIMULATION</span></article>
+        <article class="credential-card"><span class="credential-no">10</span><div><h3>Deloitte Australia — Cyber Job Simulation</h3><p>Deloitte · Jun 2026</p></div><span class="credential-kind">JOB SIMULATION</span></article>
+        <article class="credential-card"><span class="credential-no">11</span><div><h3>Cyber Security in IoT</h3><p>FutureSkills Prime · Apr 2026</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">12</span><div><h3>Network Analysis</h3><p>Security Blue Team · Apr 2026</p></div><span class="credential-kind">TRAINING</span></article>
+        <article class="credential-card"><span class="credential-no">13</span><div><h3>Firewall 101</h3><p>Infosys Springboard · Mar 2026</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">14</span><div><h3>Networking Basics</h3><p>Cisco · Jan 2026</p></div><span class="credential-kind">COURSE</span></article>
+        <article class="credential-card"><span class="credential-no">15</span><div><h3>Advent of Cyber 2025 — Certificate</h3><p>TryHackMe · Dec 2025</p></div><span class="credential-kind">PRACTICAL LAB</span></article>
+      </div>
+      <p class="disclaimer">// Selected credentials shown from the details available. Linux certificate title supplied by you; issue date not shown.</p>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-box"><div class="contact-orbit orbit-one"></div><div class="contact-orbit orbit-two"></div>
+        <div class="section-index">07 / ESTABLISH CONNECTION</div><h2>Have a signal?<br><em>Let's connect.</em></h2><p>Open to learning, collaboration, and interesting technical conversations.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/darshan-mishra-41b8a236b/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/darshan9082" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          <a class="btn btn-ghost" href="https://tryhackme.com/p/darshan177208" target="_blank" rel="noopener noreferrer">TryHackMe <span>↗</span></a>
+          <a class="btn btn-ghost" href="mailto:darshan177208@gmail.com">Email <span>↗</span></a>
+        </div>
+        <div class="contact-code">CONNECTION CHANNEL: OPEN <span class="pulse"></span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">D<span>/</span></span><span>DARSHAN<span class="muted">.exe</span></span></a><span>© <span id="year"></span> DARSHAN MISHRA</span><span>BUILT WITH CURIOSITY <b class="cyan">✳</b></span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
